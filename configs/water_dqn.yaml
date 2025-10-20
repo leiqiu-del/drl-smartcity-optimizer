@@ -1,0 +1,14 @@
+
+seed: 21
+domain: water
+network: small_city
+time_step_min: 5
+episode_steps: 576 # two days
+reward:
+  weights: { pressure_viol: 1.2, energy_cost: 1.0, leakage: 0.7 }
+dqn:
+  gamma: 0.99
+  lr: 5.0e-4
+  batch_size: 256
+  target_update: 4000
+  replay_capacity: 300000

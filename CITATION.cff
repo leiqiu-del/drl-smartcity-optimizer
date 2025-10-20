@@ -1,0 +1,10 @@
+
+cff-version: 1.2.0
+title: drl-smartcity-optimizer
+authors:
+  - family-names: Wang
+    given-names: Kyle
+version: 0.1.0
+date-released: 2025-10-20
+repository-code: https://github.com/kyle-wang/drl-smartcity-optimizer
+keywords: [smart city, deep reinforcement learning, multi-agent RL, traffic, energy grid]

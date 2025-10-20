@@ -1,0 +1,12 @@
+
+services:
+  api:
+    build: ..
+    ports: ["8100:8100"]
+    env_file: ../.env
+    command: uvicorn sc_drl.app.api_server:app --host 0.0.0.0 --port 8100
+  dashboard:
+    build: ..
+    ports: ["8601:8601"]
+    env_file: ../.env
+    command: python -m sc_drl.app.dashboard

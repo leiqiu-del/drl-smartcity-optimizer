@@ -1,0 +1,10 @@
+
+seed: 1
+domains: [traffic, energy]
+coupling:
+  emissions_to_cost: 50.0   # $ per kg CO2
+  ev_load_share: 0.25       # fraction of traffic contributing to EV charging load
+evaluation:
+  seeds: 20
+  episodes: 50
+  export_kpis: true

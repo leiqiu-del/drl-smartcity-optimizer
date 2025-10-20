@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "water_nodes",
+  "type": "object",
+  "properties": {
+    "node_id": {
+      "type": "string"
+    },
+    "elevation_m": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "node_id"
+  ]
+}

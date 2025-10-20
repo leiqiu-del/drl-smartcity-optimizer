@@ -1,0 +1,3 @@
+edge_id,from,to,capacity
+E1,N1,N2,1200
+E2,N2,N3,1000

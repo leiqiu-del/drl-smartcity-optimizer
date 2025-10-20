@@ -1,0 +1,17 @@
+
+seed: 7
+domain: energy
+topology: ieee_14
+time_step_min: 15
+episode_steps: 96 # one day
+reward:
+  weights: { cost: 1.0, curtailment: 0.8, violations: 1.2 }
+qmix:
+  gamma: 0.99
+  lr: 1.0e-3
+  batch_size: 256
+  replay_capacity: 200000
+  target_update: 2000
+demand_response:
+  price_signal: day_ahead
+  flexibility_cap: 0.15

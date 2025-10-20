@@ -1,0 +1,24 @@
+
+seed: 13
+domain: traffic
+network: grid_5x5
+time_step_s: 5
+episode_steps: 720 # 1 hour
+reward:
+  weights: { delay: 1.0, stops: 0.7, emissions: 0.5 }
+mappo:
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  lr: 3.0e-4
+  rollout_steps: 4096
+  minibatch_size: 512
+  update_epochs: 10
+  entropy_coef: 0.01
+  value_coef: 0.5
+gnn:
+  hidden_dim: 128
+  layers: 3
+constraints:
+  max_phase_duration_s: 60
+  min_green_s: 5

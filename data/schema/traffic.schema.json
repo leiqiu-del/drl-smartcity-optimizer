@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "traffic_edges",
+  "type": "object",
+  "properties": {
+    "edge_id": {
+      "type": "string"
+    },
+    "from": {
+      "type": "string"
+    },
+    "to": {
+      "type": "string"
+    },
+    "capacity": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "edge_id",
+    "from",
+    "to",
+    "capacity"
+  ]
+}
